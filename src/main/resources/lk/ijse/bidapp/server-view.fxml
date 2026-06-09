@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" 
+    fx:controller="lk.ijse.bidapp.ServerUIController"
+  spacing="15" style="-fx-padding: 20;" alignment="CENTER"
+  prefWidth="680" prefHeight="480">
+    
+    <Label text="Auction Server" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <children>
+            <Button fx:id="startButton" text="Start Server" onAction="#handleStartServer" />
+            <Button fx:id="endButton" text="End" onAction="#handleEndServer" />
+        </children>
+    </HBox>
+
+    <TextArea fx:id="logArea" editable="false" prefRowCount="12" wrapText="true" VBox.vgrow="ALWAYS" />
+    
+</VBox>
+
